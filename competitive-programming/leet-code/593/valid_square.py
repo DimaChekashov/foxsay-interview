@@ -1,6 +1,5 @@
 from typing import List
 
-
 def valid_square(p1: List[int], p2: List[int], p3: List[int], p4: List[int]) -> bool:
     def dist(a: List[int], b: List[int]) -> int:
         return (a[0] - b[0]) ** 2 + (a[1] - b[1]) ** 2
